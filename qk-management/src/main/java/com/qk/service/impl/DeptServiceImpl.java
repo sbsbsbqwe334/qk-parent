@@ -25,7 +25,7 @@ public class DeptServiceImpl implements DeptService {
     }
 
     @Override
-    public PageResult listDepts(String name, Integer status, Integer page, Integer pageSize) {
+    public PageResult<Dept> listDepts(String name, Integer status, Integer page, Integer pageSize) {
         //第一步：PageHelper开启分页
         PageHelper.startPage(page, pageSize);
         //第二步：查询数据

@@ -27,7 +27,7 @@ public class DeptController {
                            @RequestParam(defaultValue = "1") Integer page,
                            @RequestParam(defaultValue = "10")Integer pageSize){
         log.info("条件分页查询部门: name={}, status={}, page={}, pageSize={}", name, status, page, pageSize);
-        PageResult pageResult = deptService.listDepts(name,status,page,pageSize);
+        PageResult<Dept> pageResult = deptService.listDepts(name,status,page,pageSize);
         return Result.success(pageResult);
     }
 
